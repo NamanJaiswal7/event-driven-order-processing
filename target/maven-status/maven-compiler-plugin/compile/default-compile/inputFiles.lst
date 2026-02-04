@@ -1,0 +1,14 @@
+/usr/src/mymaven/src/main/java/com/example/ordersystem/worker/ValidationWorker.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/worker/PaymentWorker.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/domain/OrderStatus.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/controller/OrderController.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/repository/OrderRepository.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/dto/OrderRequest.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/worker/NotificationWorker.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/config/RabbitMQConfig.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/event/OrderCreatedEvent.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/event/OrderValidatedEvent.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/OrderSystemApplication.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/domain/Order.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/service/OrderService.java
+/usr/src/mymaven/src/main/java/com/example/ordersystem/event/PaymentProcessedEvent.java

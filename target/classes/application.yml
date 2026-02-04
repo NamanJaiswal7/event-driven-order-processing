@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: ordersystem
+  datasource:
+    url: jdbc:postgresql://localhost:5433/orderdb
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: user
+    password: password
+    listener:
+      simple:
+        retry:
+          enabled: true
+          initial-interval: 1000ms
+          max-attempts: 3
+          max-interval: 10000ms
+          multiplier: 2.0
+
+logging:
+  level:
+    com.example.ordersystem: DEBUG
+    org.springframework.amqp: INFO
